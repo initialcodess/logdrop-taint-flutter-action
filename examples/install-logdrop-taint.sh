@@ -2,13 +2,13 @@
 # Installs the LogDrop Flutter taint analyzer: one self-contained binary that needs no
 # Dart SDK, no pub get and none of the project's dependencies.
 #
-#   LOGDROP_VERSION=v1.2.0 LOGDROP_DIR="$HOME/.logdrop" ./install-logdrop-taint.sh
+#   LOGDROP_VERSION=v1.2.1 LOGDROP_DIR="$HOME/.logdrop" ./install-logdrop-taint.sh
 #
 # Used by the GitHub Action and by the CircleCI, GitLab, Jenkins and Bitrise recipes
 # beside it, so every CI system installs the analyzer the same way.
 set -euo pipefail
 
-VERSION="${LOGDROP_VERSION:-v1.2.0}"
+VERSION="${LOGDROP_VERSION:-v1.2.1}"
 DIR="${LOGDROP_DIR:-$HOME/.logdrop}"
 REPO="initialcodess/logdrop-taint-flutter-action"
 
@@ -73,6 +73,8 @@ expected_sha() {
     v1.1.1-macos-arm64) echo "8bf016b04bae8ea47df93b94c013763c362985ffa9a58c5d0e07888d87589b78" ;;
     v1.2.0-linux-x64)   echo "1322b50a7663545bb624c73b23648a18af5117baf32139238c29c789db722ace" ;;
     v1.2.0-macos-arm64) echo "2a84148596ff9260fd9262f8bed3c38e288671b2784036b802f08559e6adf823" ;;
+    v1.2.1-linux-x64)   echo "1a3623dca7539d39e7457d9291ef4f8e82b7d9df9d00db0fe290072e38ef16cf" ;;
+    v1.2.1-macos-arm64) echo "148194ccd8b2d615b4ec9a70983a9dde3baa386d53dd4eab4f6f170e8293e52c" ;;
     *)                  echo "" ;;
   esac
 }
